@@ -31,7 +31,10 @@ De opdrachtgevers hebben een aantal user stories (opdrachten/dingen die ze wille
 Er stond geen vaste datum waanner alles af moet, wij hadden afgesproken om te kijken hoe ver wij komen elke drie weken bij de code check/review.
 Ik heb samen met Rayan, Maaike en Nazneen de debriefing geschreven, verder gingen we zelfstandig lekker door met onze eigen User story.
 
-### PB
+### Plan Board
+
+<img width="400" alt="Screenshot 2022-10-25 at 11 51 47" src="https://user-images.githubusercontent.com/112861555/197742552-ee507df1-f17a-4df9-9f91-e7830c680f79.png">
+
 
 
 
