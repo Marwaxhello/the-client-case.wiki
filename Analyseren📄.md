@@ -19,6 +19,8 @@ Wij moesten samen met een groep een briefing debriefing schrijven. Hier heb ik b
 **_Onze debriefing was goedgekeurd door de opdrachtgevers_**     
 _(Ze gingen akkord met alles in de debriefing met geen andere feedback)_
 
+<img width="500" alt="Screenshot 2022-10-25 at 11 54 11" src="https://user-images.githubusercontent.com/112861555/197743224-bca68171-ecce-4fc8-aeb2-3fb7ca1951ef.png">
+
 [Debriefing Vini Mini.pdf](https://github.com/Marwaxhello/the-client-case/files/9858447/Debriefing.Vini.Mini.pdf)
 
 
