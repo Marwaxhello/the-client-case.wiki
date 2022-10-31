@@ -27,7 +27,22 @@ Als eerst heb ik mijn CSS en mijn JavaScript gelinkt aan mijn HTML daarna
 ### HTML
 
 Bij mijn HTML code heb ik de elementen div, div class, div id, span en button gebruikt.
-In mijn HTML heb ik boven mijn code een stuk text met daar wat de code voor staat.
+In mijn codes heb ik comments staan boven elke code.
+
+Ik begon eerst met de "chat-bar-collapsible" te maken en een button id te geven en daarnaast een icoontje te plaatsen.
+
+<img width="1013" alt="Screenshot 2022-10-31 at 03 38 56" src="https://user-images.githubusercontent.com/112861555/198919707-a0d9cbc5-a946-4ada-8ea8-1ff9e0247253.png">
+
+Verder heb ik de "Message Container" gemaakt met een div class en daarin de "Messages".
+
+<img width="1013" alt="Screenshot 2022-10-31 at 03 42 23" src="https://user-images.githubusercontent.com/112861555/198920038-1cb21f36-f445-4d6f-a5a5-6c45af15437b.png">
+
+En als laatst heb ik "chat-bar-icons" geplaatst bij de chat
+
+<img width="1013" alt="Screenshot 2022-10-31 at 03 46 41" src="https://user-images.githubusercontent.com/112861555/198920492-73b986ff-a32c-446e-b8ff-1a6f17e1b541.png">
+
+
+
 
 <img width="500" alt="Screenshot 2022-10-26 at 11 31 19" src="https://user-images.githubusercontent.com/112861555/197990866-9b43109d-6db1-45ba-be48-70a7d09297bb.png">
 
