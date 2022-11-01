@@ -13,6 +13,17 @@ Wireframes heb ik gebruikt als inspiratie, ook heb ik inspiratie opgezocht op an
  
 <img width="400" alt="Screenshot 2022-10-26 at 10 47 50" src="https://user-images.githubusercontent.com/112861555/197980271-e7f5586c-0f23-476c-956b-2881282a72bd.png">
 
+### Figma
+
+Deze ontwerp (schets) is gemaakt in Figma. Het was mij eerste keer dat ik iets heb gemaakt in Figma. Ik vond het leuk om met Figma te werken, ik wil mij meer gaan verdiepen in Figma, zodat ik nog beter wireframes kan maken. Ik ben de Adobe programma’s gewend en het was wel heel erg vergelijkbaar, dus voor mij was het best wel makkelijk om met Figma te werken.
+
+
+<img width="600" alt="Screenshot 2022-11-01 at 09 53 28" src="https://user-images.githubusercontent.com/112861555/199195583-2eecd942-4263-4454-a02f-59e79e94d7b7.png">
+
+
+<img width="600" alt="Screenshot 2022-11-01 at 09 53 12" src="https://user-images.githubusercontent.com/112861555/199195627-f6339082-6af9-4c11-be7d-6528ee4556e8.png">
+
+
 
 ### Breakdownschets
 
